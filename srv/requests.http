@@ -1,0 +1,104 @@
+# GET http://localhost:4004/leave/LeaveRequest
+
+# ###
+# POST http://localhost:4004/leave/LeaveRequest
+# Content-Type: application/json
+
+# {
+#     "ID": "l3c04f5c-3d4e-6f7a-0f2c-333333333444",
+#       "createdAt": "2026-08-09T07:48:36.537Z",
+#       "createdBy": "anonymous",
+#       "modifiedAt": "2026-08-09T07:48:36.537Z",
+#       "modifiedBy": "anonymous",
+#       "LeaveDays": 0,
+#       "employee_ID": "e2b93f4b-2c3d-5e6f-9f1b-222222222222"
+# }
+
+# ###
+# GET http://localhost:4004/leave/Employee
+
+# ###
+# POST http://localhost:4004/leave/Employee
+# Content-Type: application/json
+
+#  {
+#       "ID": "e1a82f3a-1b2c-4d5e-8f0a-111111111122",
+#       "createdAt": "2026-08-09T07:51:03.837Z",
+#       "createdBy": "anonymous",
+#       "modifiedAt": "2026-08-09T07:51:03.837Z",
+#       "modifiedBy": "anonymous",
+#       "Name": "Alice Sink",
+#       "Email": "alice.sink@example.com",
+#       "Active": false
+# }
+
+# ###
+# POST http://localhost:4004/leave/LeaveRequest
+# Content-Type: application/json
+
+# {
+#   "LeaveDays": 3,
+#   "Status": "Pending",
+#   "employee_ID": "e3c04f5c-3d4e-6f7a-0f2c-333333333333"
+# }
+
+
+# GET http://localhost:4004/library/Books
+
+# ###
+# GET http://localhost:4004/library/LoanItems
+
+# ###
+# POST http://localhost:4004/library/Books
+# Content-Type: application/json
+
+# {
+#   "Title": "Invalid Price Book",
+#   "Genre": "Test",
+#   "Price": 0,
+#   "AvailableCopies": 10
+# }
+
+# ###
+# POST http://localhost:4004/library/LoanItems
+# Content-Type: application/json
+
+# {
+#   "Book_ID": "a1a1a1a1-a1a1-a1a1-a1a1-a1a1a1a1a1a1",
+#   "Quantity": 999
+# }
+
+# # PATCH http://localhost:4004/library/Books
+# # Content-Type: application/json
+
+# # {
+# #   "ID": "a1a1a1a1-a1a1-a1a1-a1a1-a1a1a1a1a1a1",
+# #   "Price": 0
+# # }
+
+# ###
+
+# POST http://localhost:4004/library/BorrowBook
+# Content-Type: application/json
+
+# {
+#   "memberid": "44444444-4444-4444-4444-444444444444",
+#   "bookid": "a1a1a1a1-a1a1-a1a1-a1a1-a1a1a1a1a1a1",
+#   "quantity": 1
+# }
+
+# ###
+
+# POST http://localhost:4004/library/ReturnBook
+# Content-Type: application/json
+
+# {
+#   "memberid": "44444444-4444-4444-4444-444444444444",
+#   "bookid": "a1a1a1a1-a1a1-a1a1-a1a1-a1a1a1a1a1a1",
+#   "quantity": 1
+# }
+
+
+
+###
+GET http://localhost:4004/flight/Flight

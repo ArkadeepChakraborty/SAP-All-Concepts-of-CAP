@@ -1,0 +1,45 @@
+{
+  "xsappname": "allconceptsintwo",
+  "tenant-mode": "dedicated",
+  "description": "Security profile of called application",
+  "scopes": [
+    {
+      "name": "uaa.user",
+      "description": "UAA"
+    },
+    {
+      "name": "$XSAPPNAME.Receptionist",
+      "description": "Receptionist"
+    },
+    {
+      "name": "$XSAPPNAME.HotelAdmin",
+      "description": "HotelAdmin"
+    },
+    {
+      "name": "$XSAPPNAME.Passenger",
+      "description": "Passenger"
+    },
+    {
+      "name": "$XSAPPNAME.FlightAdmin",
+      "description": "FlightAdmin"
+    },
+    {
+      "name": "$XSAPPNAME.Employee",
+      "description": "Employee"
+    },
+    {
+      "name": "$XSAPPNAME.LeaveAdmin",
+      "description": "LeaveAdmin"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "Token_Exchange",
+      "description": "UAA",
+      "scope-references": [
+        "uaa.user"
+      ]
+    }
+  ],
+  "attributes": []
+}
